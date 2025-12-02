@@ -1,0 +1,56 @@
+{
+    "about": {
+        "title": "Hi,I'm",
+        "description": "I'm a Frontend Developer focused on creating modern, responsive, and high-performance user interfaces. I love building products that feel great to use and solve real problems.",
+        "infoCards": [{
+                "label": "Role",
+                "value": "Frontend Developer"
+            },
+            {
+                "label": "Experience",
+                "value": "1+ Years"
+            },
+            {
+                "label": "Learning",
+                "value": "TypeScript, Animations"
+            },
+            {
+                "label": "Location",
+                "value": "India"
+            }
+        ],
+        "skills": [
+            "/react.jpg",
+            "/js.png",
+            "/gsap2.png"
+        ],
+        "whatIDo": [{
+                "id": 1,
+                "text": "Pixel-perfect UI development"
+            },
+            {
+                "id": 2,
+                "text": "Responsive web design"
+            },
+            {
+                "id": 3,
+                "text": "Reusable component architecture"
+            },
+            {
+                "id": 4,
+                "text": "Smooth UI animations"
+            },
+            {
+                "id": 5,
+                "text": "Performance-focused builds"
+            }
+        ],
+        "interests": [
+            "Building side projects",
+            "Gym & Fitness",
+            "UI/UX exploration",
+            "Learning new technologies"
+        ],
+        "image": "/Anil.jpg"
+    }
+}
