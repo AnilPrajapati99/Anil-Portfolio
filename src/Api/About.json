@@ -23,6 +23,7 @@
             "/react.jpg",
             "/js.png",
             "/gsap2.png"
+
         ],
         "whatIDo": [{
                 "id": 1,
@@ -50,6 +51,28 @@
             "Gym & Fitness",
             "UI/UX exploration",
             "Learning new technologies"
+        ],
+        "social": [{
+                "color": "#0A66C2",
+                "link": "https://www.linkedin.com/in/anil-prajapati-4a76492b8",
+                "logo": "FaLinkedin"
+            },
+            {
+                "color": "black",
+                "link": "https://x.com/crazy_anil___",
+                "logo": "FaXTwitter"
+            },
+            {
+                "color": "#DC3074",
+                "link": "https://www.instagram.com/bhaiyadeveloper.hu/",
+                "logo": "FaInstagram"
+            },
+            {
+                "color": "black",
+                "link": "https://github.com/AnilPrajapati99",
+                "logo": "BsGithub"
+            }
+
         ],
         "image": "/Anil.jpg"
     }
