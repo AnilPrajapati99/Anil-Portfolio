@@ -1,10 +1,11 @@
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import { AppLayout } from './Components/Layout/AppLayout'
-import './App.css'
-
 import { Home } from './Pages/Home'
 import { Projects } from './Pages/Projects'
 import { ErrorPage } from './Pages/ErrorPage'
+import './App.css'
+import { Allblog} from './Pages/Allblog'
+import  BlogDetail  from './Pages/BlogDetail'
 
 
 const App=()=> {
@@ -16,12 +17,16 @@ const App=()=> {
       errorElement:<ErrorPage/>,
       children:[
         {
-      path:'/',
+     index:true,
       element:<Home/>,
     },
     {
-      path:'projects',
-      element:<Projects/>
+      path:'blog',
+      element:<Allblog/>
+    },
+    {
+      path:'blog/:id',
+      element:<BlogDetail/>
     },
       ]
     } 

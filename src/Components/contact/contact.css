@@ -1,0 +1,77 @@
+/* Main container */
+
+.contact-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+
+/* Heading */
+
+.contact-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+
+/* Form */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+/* Labels */
+
+.contact-form label {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+/* Input fields */
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+
+/* Focus effect */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 0 5px rgba(108, 99, 255, 0.3);
+}
+
+
+/* Button */
+
+.contact-form button {
+    padding: 12px;
+    background: #6c63ff;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+
+/* Hover */
+
+.contact-form button:hover {
+    background: #584df2;
+}

@@ -28,5 +28,20 @@
             "live": "https://task-flow-demo.netlify.app"
         },
         "image": "https://via.placeholder.com/300x200?text=Task+Flow+Manager"
+    },
+    {
+        "id": 3,
+        "name": "Task Flow Manager",
+        "overview": "A simple and clean task management app where users can add tasks, track progress, switch between views, and mark tasks as completed. Built for practicing CRUD operations.",
+        "technologies": [
+            { "name": "JavaScript", "color": "#ffeb3b" },
+            { "name": "React", "color": "#90caf9" },
+            { "name": "GSAP", "color": "#a5d6a7" }
+        ],
+        "social": {
+            "github": "https://github.com/username/task-flow",
+            "live": "https://task-flow-demo.netlify.app"
+        },
+        "image": "https://via.placeholder.com/300x200?text=Task+Flow+Manager"
     }
 ]

@@ -1,0 +1,34 @@
+[{
+        "id": 1,
+        "title": "Getting Started With React",
+        "slug": "getting-started-with-react",
+        "tags": ["React", "JavaScript", "Frontend"],
+        "img": "https://miro.medium.com/v2/resize:fit:1400/1*__f27S-qQF2CAASt5bOwqg.png",
+        "description": "A beginner-friendly introduction to React fundamentals and component-based architecture.",
+        "tech": ["React", "JSX", "ES6"],
+        "date": "2025-02-10",
+        "readTime": "5 min"
+    },
+    {
+        "id": 2,
+        "title": "Understanding Tailwind CSS",
+        "slug": "understanding-tailwind-css",
+        "tags": ["CSS", "Tailwind", "Styling"],
+        "img": "/images/tailwind-blog.png",
+        "description": "Learn how utility-first CSS makes building modern UI faster and much more consistent.",
+        "tech": ["Tailwind CSS", "PostCSS"],
+        "date": "2025-02-22",
+        "readTime": "4 min"
+    },
+    {
+        "id": 3,
+        "title": "Building a Portfolio with React Router",
+        "slug": "portfolio-with-react-router",
+        "tags": ["React", "Routing", "SPA"],
+        "img": "/images/router-blog.png",
+        "description": "A full guide on creating multi-page navigation in React using React Router DOM.",
+        "tech": ["React Router", "SPA"],
+        "date": "2025-03-01",
+        "readTime": "6 min"
+    }
+]

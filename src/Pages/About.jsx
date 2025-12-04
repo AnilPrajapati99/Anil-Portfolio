@@ -11,7 +11,7 @@ const {label,value} = infoCards[0]
 
   return (
     <div className='container'>
-        <div className="about">
+        <div className="about" id='about'>
             <h1><span>About</span><br /> Me</h1>
                 <div className="about-content">
                     <div className="left">

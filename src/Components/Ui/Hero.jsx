@@ -2,24 +2,19 @@ import { NavLink } from "react-router-dom"
 import { Coding } from "./Coding"
 
 export const Hero = ()=>{
-                let img = <img className="gsap-img" src="./gsap.png" alt="" />
-                let img2 = <img className="gsap-img" src="./React.png" alt="" />
-                let img3 = <img className="gsap-img" src="./js.png" alt="" />
-
      const code = [
         {
         to:"https://react.dev/",
-        img:img2,
+  
         name:"React",
     },
         {
         to:"https://developer.mozilla.org/en-US/docs/Web/JavaScript",
-        img:img3,
+       
         name:"JavaScript",
     },
         {
         to:"https://gsap.com/docs/v3/",
-        img:img,
         name:"Gsap",
     }
 ]
@@ -36,16 +31,16 @@ export const Hero = ()=>{
                       <div className="cta">
                   <NavLink to='https://drive.google.com/file/d/1ormIiMVpWGAMOZ3FZVj_XrKPkEmPlPQj/view' target="_blank">
                         <button className="resume">
-                            <img src="./resume.svg" alt="" />
+                            <img loading="lazy" src="./resume.svg" alt="" />
                             <p>Resume / CV</p>
                         </button>
                 </NavLink>
-                  <NavLink>
+                  <a href="tel:+919016165875">
                         <button className="hire">
                             {/* <img src="" alt="" /> */}
                             <p>Hire Me</p>
                         </button>
-                </NavLink>
+                </a>
       </div>
                 </div>
 
