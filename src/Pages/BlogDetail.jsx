@@ -1,9 +1,11 @@
 import React, { useState } from 'react'
 import Blogdata from '../Api/Blog.json'
-import { useParams } from 'react-router-dom'
+import { useNavigate, useParams } from 'react-router-dom'
 import Blogcompo from '../Components/Ui/ShiningText/Blogcompo'
+import { Blogpost } from '../Components/Ui/Blogpost/Blogpost'
 
 const BlogDetail = () => {
+    const navigate = useNavigate()
     const params = useParams()
   console.log(params);
   
@@ -18,9 +20,8 @@ const BlogDetail = () => {
     }
   return (
     <div className='container'>
-        <div className="projects-grid">
-                <Blogcompo key={data.id} blog={data}/>
-        </div>
+      <button onClick={()=>navigate('/blog')} className='btn'>Back</button>
+                <Blogpost blog={data}/>
     </div>
   )
 }

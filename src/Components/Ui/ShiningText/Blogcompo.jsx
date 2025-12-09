@@ -5,7 +5,7 @@ import { NavLink } from 'react-router-dom';
 
 const Blogcompo = ({blog}) => {
     const {id,title,img,readTime,slug,description,tags} = blog
-    console.log(blog);
+    // console.log(description.length);
     
   return (
 
@@ -15,9 +15,9 @@ const Blogcompo = ({blog}) => {
                       </div>
                       <div className="text-content">
                       <div className='name-link'>
-                          <h1>{title}</h1>
+                          <h1>{title.length > 40? title.slice(0,40) + "..." : title}</h1>
                       </div>
-                      <p>{description}</p>
+                      {description && (<p>{description.length > 170 ? description.slice(0,170) +'..' :description}</p>)}
                       <p>Tags</p>
                       <div className="tech">
                           {tags && tags.map((val,id)=>(

@@ -6,6 +6,7 @@ import { ErrorPage } from './Pages/ErrorPage'
 import './App.css'
 import { Allblog} from './Pages/Allblog'
 import  BlogDetail  from './Pages/BlogDetail'
+// import { Blogpost } from './Components/Ui/Blogpost/Blogpost'
 
 
 const App=()=> {

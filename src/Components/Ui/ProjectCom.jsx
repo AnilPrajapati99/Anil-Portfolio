@@ -1,16 +1,14 @@
-import projectData from '../../Api/projects.json'
 import { FiGithub } from "react-icons/fi";
 import { FaArrowRightLong, FaGithub } from "react-icons/fa6";
 import { BsBrowserChrome } from "react-icons/bs";
-const ProjectCom = () => {
+const ProjectCom = ({projectData}) => {
     
     
 return (
 <>
 {projectData.map((val)=>{
-console.log(val);
-
 const {id,name,overview,technologies,social,image} = val
+console.log(overview.slice(0,100));
 
 return (
 
@@ -27,7 +25,7 @@ return (
         
     </div>
 </div>
-<p>{overview}</p>
+<p>{overview.length > 170 ? overview.slice(0,170) +'..' :overview}</p>
 <p>Technologies</p>
 <div className="tech">
     {technologies.map((val,id)=>(
