@@ -6,6 +6,7 @@ import { ErrorPage } from './Pages/ErrorPage'
 import './App.css'
 import { Allblog} from './Pages/Allblog'
 import  BlogDetail  from './Pages/BlogDetail'
+import ProjectsDet from './Pages/ProjectsDet'
 // import { Blogpost } from './Components/Ui/Blogpost/Blogpost'
 
 
@@ -20,6 +21,14 @@ const App=()=> {
         {
      index:true,
       element:<Home/>,
+    },
+    {
+      path:'projects',
+      element:<Projects/>
+    },
+    {
+      path:'projects/:name',
+      element:<ProjectsDet/>
     },
     {
       path:'blog',

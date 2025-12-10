@@ -1,7 +1,4 @@
-import React from 'react'
 import '../Blogpost/Blogpost.css'
-import BlogData from '../../../Api/Blog.json'
-import { div, span } from 'framer-motion/client'
 export const Blogpost = ({blog}) => {
 console.log(blog);
   

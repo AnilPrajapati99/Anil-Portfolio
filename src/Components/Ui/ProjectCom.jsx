@@ -1,6 +1,7 @@
 import { FiGithub } from "react-icons/fi";
 import { FaArrowRightLong, FaGithub } from "react-icons/fa6";
 import { BsBrowserChrome } from "react-icons/bs";
+import { NavLink } from "react-router-dom";
 const ProjectCom = ({projectData}) => {
     
     
@@ -40,7 +41,7 @@ return (
     <div className="dot"></div>
     <p>Done</p>
 </div>
-<div className="right"><p>More Details </p><FaArrowRightLong style={{fontSize:"17px",color:"#818181"}} /></div>
+<div className="right" ><NavLink to={`/projects/${name}`} style={{display:'flex',alignItems:"center",gap:"0.5rem"}}><p>More Details </p><FaArrowRightLong style={{fontSize:"17px",color:"#818181"}} /></NavLink></div>
 </div>
 </div>
 </div>

@@ -14,7 +14,7 @@ export const Headers = ()=>{
                 </NavLink>
                 <div className="nav-page">
                     <ul>
-                       <li><Link className="link" >Projects</Link></li>
+                       <li><Link className="link" to={'/projects'} >Projects</Link></li>
                        <li><a href="#about" className="link">About</a></li>
                        <li><Link className="link" to="/blog" >Blog</Link></li>
                     </ul>
@@ -30,7 +30,7 @@ export const Headers = ()=>{
                     setMenu(!showMenu)}}><IoMdMenu /></button>
                 {showMenu ? <div className="ham-menu">
                     <ul>
-                       <li><Link  >Projects</Link></li>
+                       <li><Link  to={'/projects'}>Projects</Link></li>
                        <li><a href="#about">About</a></li>
                        <li><Link  to="/blog" >Blog</Link></li>
                     </ul>
